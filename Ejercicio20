@@ -1,0 +1,21 @@
+Cuenta por distribución para el conjunto:
+  2 - 5 - 3 - 0 - 2 - 3 - 0 - 3
+Los valores van de 0 a 5.
+Tabla de conteo inicial (contamos las veces que aparece cada número):
+Valor  Conteo
+  0      2
+  1      0
+  2      2
+  3      3
+  4      0
+  5      1
+Tabla acumulada (se suma cada posición con la anterior):
+Valor  Acumulado
+  0        2
+  1        2
+  2        4
+  3        7
+  4        7
+  5        8
+Vector final ordenado (colocamos cada elemento acorde al acumulado):
+  0 - 0 - 2 - 2 - 3 - 3 - 3 - 5
