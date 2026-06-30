@@ -1,0 +1,20 @@
+Ordenar el conjunto con shellsort:
+  256 - 458 - 365 - 298 - 043 - 648 - 778 - 621 - 655 - 019 - 124 - 847
+Con gap(4):
+  (256,043,655) -- ordenar dentro del grupo --> (043,256,655)
+  (458,648,019) -- ordenar dentro del grupo --> (019,458,648)
+  (365,778,124) -- ordenar dentro del grupo --> (124,365,778)
+  (298,621,847) -- ordenar dentro del grupo --> (298,621,847)
+resultante con gap(4):
+  043 - 019 - 124 - 298 - 256 - 458 - 365 - 621 - 655 - 648 - 778 - 847
+Con gap(2):
+  (043,124,256,365,655,778) -- ordenar dentro del grupo (ya estaba ordenado) --> (043,124,256,365,655,778)
+  (019,298,458,621,648,847) -- ordenar dentro del grupo (ya estaba ordenado) --> (019,298,458,621,648,847)
+resultante con gap(2):
+  043 - 019 - 124 - 298 - 256 - 458 - 365 - 621 - 655 - 648 - 778 - 847
+Con gap(1):
+  (043,019,124,298,256,458,365,621,655,648,778,847) -- ordenar dentro del grupo --> (019,043,124,256,298,365,458,621,648,655,778,847)
+resultante con gap(1):
+  019 - 043 - 124 - 256 - 298 - 365 - 458 - 621 - 648 - 655 - 778 - 847
+Vectores ordenados con shellsort:
+  019 - 043 - 124 - 256 - 298 - 365 - 458 - 621 - 648 - 655 - 778 - 847
