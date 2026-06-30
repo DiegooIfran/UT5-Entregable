@@ -1,0 +1,31 @@
+Ejercicio 15 - Selección Directa
+
+COMIENZO: [223, 784, 376, 285, 015, 440, 666, 007]
+
+En cada iteración se busca el mínimo en la parte no ordenada
+y se intercambia con la primera posición no ordenada.
+
+
+Iteración 1: mín en [0..7] = 007 (pos 7). Swap arr[0] con arr[7].
+Estado: [007 | 784, 376, 285, 015, 440, 666, 223]
+
+Iteración 2: mín en [1..7] = 015 (pos 4). Swap arr[1] con arr[4].
+Estado: [007, 015 | 376, 285, 784, 440, 666, 223]
+
+Iteración 3: mín en [2..7] = 223 (pos 7). Swap arr[2] con arr[7].
+Estado: [007, 015, 223 | 285, 784, 440, 666, 376]
+
+Iteración 4: mín en [3..7] = 285 (pos 3). Ya está en su lugar, no hay swap.
+Estado: [007, 015, 223, 285 | 784, 440, 666, 376]
+
+Iteración 5: mín en [4..7] = 376 (pos 7). Swap arr[4] con arr[7].
+Estado: [007, 015, 223, 285, 376 | 440, 666, 784]
+
+Iteración 6: mín en [5..7] = 440 (pos 5). Ya está en su lugar, no hay swap.
+Estado: [007, 015, 223, 285, 376, 440 | 666, 784]
+
+Iteración 7: mín en [6..7] = 666 (pos 6). Ya está en su lugar, no hay swap.
+Estado: [007, 015, 223, 285, 376, 440, 666 | 784]
+
+
+Vector final ordenado: [007, 015, 223, 285, 376, 440, 666, 784]

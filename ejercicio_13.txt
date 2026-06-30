@@ -1,0 +1,40 @@
+Ejercicio 13 - Quicksort (pivote = último elemento)
+
+COMIENZO: [223, 784, 376, 285, 015, 440, 666, 007]
+
+Se recorre de izquierda a derecha colocando los menores/iguales
+al pivote a la izquierda. Al final se ubica el pivote en su posición definitiva.
+
+
+Partición 1 - [0..7] pivote = 007
+Ningún elemento es <= 007. Se intercambia arr[0] con arr[7].
+Estado: [007 | 784, 376, 285, 015, 440, 666, 223]
+Pivote 007 queda en posición 0. Pendiente: [1..7]
+
+
+Partición 2 - [1..7], pivote = 223
+Solo arr[4]=015 es <= 223. Se intercambia arr[1] con arr[4], luego pivote a pos 2.
+ swap(784, 015): [007, 015, 376, 285, 784, 440, 666, 223]
+ swap(376, 223): pivote a posición 2
+Estado: [007, 015 | 223 | 285, 784, 440, 666, 376]
+Pendientes: [3..7]
+
+
+Partición 3 - [3..7] pivote = 376
+Solo arr[3]=285 es <= 376 (ya está en su lugar). Se intercambia arr[4] con arr[7].
+ swap(784, 376): pivote a posición 4
+Estado: [007, 015, 223, 285 | 376 | 440, 666, 784]
+Pendientes: [5..7]
+
+
+Partición 4 - [5..7] pivote = 784
+Todos los elementos son <= 784, no hay intercambios. Pivote queda en posición 7.
+Estado: [007, 015, 223, 285, 376, 440, 666 | 784]
+Pendiente: [5..6]
+
+
+Partición 5 - [5..6], pivote = 666
+arr[5]=440 <= 666, ya en su lugar. Pivote queda en posición 6.
+Estado: [007, 015, 223, 285, 376, 440 | 666, 784]
+
+Vector final ordenado: [007, 015, 223, 285, 376, 440, 666, 784]
