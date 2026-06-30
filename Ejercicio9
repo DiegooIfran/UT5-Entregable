@@ -16,5 +16,5 @@ Con gap(1):
   (043,019,124,298,256,458,365,621,655,648,778,847) -- ordenar dentro del grupo --> (019,043,124,256,298,365,458,621,648,655,778,847)
 resultante con gap(1):
   019 - 043 - 124 - 256 - 298 - 365 - 458 - 621 - 648 - 655 - 778 - 847
-Vectores ordenados con shellsort:
+Conjunto ordenado con shellsort:
   019 - 043 - 124 - 256 - 298 - 365 - 458 - 621 - 648 - 655 - 778 - 847
